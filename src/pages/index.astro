@@ -1,16 +1,71 @@
 ---
-
+import '../global.css';
+const siteTitle = "Doğanın Kalbi: Kara Yosunları";
+const productPrice = "250₺";
+const shippingStatus = "Ücretsiz Kargo";
 ---
 
-<html lang="en">
+<html lang="tr">
 	<head>
 		<meta charset="utf-8" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>{siteTitle}</title>
 	</head>
-	<body>
-		<h1>Astro</h1>
+	<body class="bg-stone-50 text-stone-900 font-sans">
+		<main class="max-w-3xl mx-auto px-6 py-20">
+			<div class="text-center mb-16">
+				<h1 class="text-5xl md:text-6xl font-bold text-green-900 mb-6 tracking-tight">
+					{siteTitle}
+				</h1>
+				<p class="text-xl text-stone-600 leading-relaxed max-w-2xl mx-auto">
+					Teraryumlar, bonsailer ve sanatsal tasarımlarınız için 
+					orman tabanından toplanmış, canlı ve taze kara yosunu.
+				</p>
+			</div>
+
+			<div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-stone-100 mb-12">
+				<div class="md:flex">
+					<div class="md:w-1/2 bg-stone-200 h-64 md:h-auto flex items-center justify-center relative">
+						<span class="text-stone-500 font-medium">Yosun Görseli (Eklenecek)</span>
+						<div class="absolute top-4 left-4 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+							Canlı Stok
+						</div>
+					</div>
+					
+					<div class="p-8 md:w-1/2 flex flex-col justify-center">
+						<h2 class="text-2xl font-bold text-green-800 mb-2">Premium Tabaka Yosun</h2>
+						<p class="text-stone-500 text-sm mb-6">Yaklaşık 20x20cm kapalı kap</p>
+						
+						<div class="flex items-end mb-6">
+							<span class="text-4xl font-bold text-stone-900">{productPrice}</span>
+							<span class="text-green-600 text-sm font-semibold ml-2 mb-2 bg-green-100 px-2 py-1 rounded">{shippingStatus}</span>
+						</div>
+
+						<ul class="text-sm text-stone-600 space-y-2 mb-8">
+							<li class="flex items-center">
+								<svg class="w-4 h-4 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+								%100 Doğal ve Canlı
+							</li>
+							<li class="flex items-center">
+								<svg class="w-4 h-4 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+								Nemli Paketleme
+							</li>
+							<li class="flex items-center">
+								<svg class="w-4 h-4 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+								Hemen Kullanıma Hazır
+							</li>
+						</ul>
+
+						<a href="https://wa.me/905XXXXXXXXX?text=Merhaba,%20kara%20yosunu%20siparişi%20vermek%20istiyorum." 
+						   target="_blank"
+						   class="block w-full text-center bg-green-700 hover:bg-green-800 text-white text-lg font-bold py-4 rounded-xl transition duration-300 shadow-lg hover:shadow-green-900/20">
+							WhatsApp ile Sipariş Ver
+						</a>
+						<p class="text-xs text-center text-stone-400 mt-4">Ödeme ve teslimat detayları konuşulacaktır.</p>
+					</div>
+				</div>
+			</div>
+		</main>
 	</body>
 </html>
